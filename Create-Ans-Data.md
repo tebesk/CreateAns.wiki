@@ -1,4 +1,7 @@
 1.　もとのファイルを半分にし、Denoise&Threshをかける。（CreateTestData.py）
+
 2.　回答ラインを抽出し、半分の画像になるようにする。（HalfAnsMaker.py）
+
 3.　1に対して、2で作ったデータを貼り付ける。
+
 4.　3を用いて、ラインより右側の組織領域を抽出する。(AreaFinder.py)
