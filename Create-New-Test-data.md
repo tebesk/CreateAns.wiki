@@ -5,3 +5,5 @@
 ２．Denoising.py
 
 ３．thresh.py
+
+これを一気に処理してくれるCodeとして「CreateTestData.py」を作成
